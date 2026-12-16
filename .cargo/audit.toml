@@ -1,0 +1,7 @@
+# cargo audit configuration. Every ignored advisory must have a reason and
+# should be removed as soon as the upstream fix can be adopted.
+[advisories]
+ignore = [
+  "RUSTSEC-2026-0594", # cookie 0.16: required by actix-web 4.x; fixed in cookie >= 0.18.3, needs an actix-web release that moves to it
+  "RUSTSEC-2026-0258", # h2 0.3: required by actix-http 3.x; fixed in h2 >= 0.4.16, needs an actix-http release that moves to it
+]
